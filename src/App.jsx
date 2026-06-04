@@ -6,7 +6,7 @@ import Matchmaker from './pages/Matchmaker';
 import About from './pages/About';
 import CreateTripModal from './components/CreateTripModal';
 import { initialGroupsData, destinationsData } from './data/travelData';
-import { Compass, Github, Heart } from 'lucide-react';
+import { Compass, Heart } from 'lucide-react';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('home');
